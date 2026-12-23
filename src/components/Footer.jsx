@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Phone, Mail, Play } from "lucide-react";
-import { FaInstagram, FaFacebookF, FaXTwitter, FaLinkedinIn } from "react-icons/fa6";
+import { FaInstagram, FaFacebookF, FaXTwitter, FaLinkedinIn, FaYoutube } from "react-icons/fa6";
 import { NAV_LINKS, CONTACT_EMAIL, SOCIAL_LINKS, waLink } from "../config/site";
 import { SERVICES } from "../data/services";
 
@@ -15,6 +15,7 @@ const SOCIALS = [
   { icon: FaFacebookF, label: "Facebook", href: SOCIAL_LINKS.facebook },
   { icon: FaXTwitter, label: "X", href: SOCIAL_LINKS.x },
   { icon: FaLinkedinIn, label: "LinkedIn", href: SOCIAL_LINKS.linkedin },
+    { icon: FaYoutube, label: "YouTube", href: SOCIAL_LINKS.youtube },
 ];
 
 export default function Footer() {
